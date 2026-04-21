@@ -179,32 +179,6 @@ DCBench employs a **5-level, multi-dimensional scoring rubric** designed to asse
 | **L3** | Cognitive Reasoning Depth | 40 | Assumption identification & logic rigor (15) + Boundary/anomaly thinking (15) + Self-verification & reflection (10) |
 | **L4** | Result Validity | 5 | Deliverability: format, caliber, units, conclusion-evidence consistency |
 
-### Scoring Hard Constraints
-
-To suppress subjective "feeling scores" and improve consistency:
-
-- **Evidence Threshold**: Scores ≥ 6 require the judge to cite specific supporting text from the model's response
-- **No Fabrication**: Judges must not infer what the model "intended to express" — unwritten = incomplete
-- **No Double Penalty**: A single defect cannot be penalized across multiple dimensions unless it causes independent failures
-
-### Delivery Failure Rules
-
-Special hard caps apply when models fail to deliver:
-
-| Failure Type | Definition | Total Cap | L0 Cap | L4 Cap |
-|---|---|---:|---:|---:|
-| **Fail** | No final output matching task requirements | ≤ 15 | ≤ 2 | 0 |
-| **Truncated** | Response cut off mid-stream or format unclosed | ≤ 18 | ≤ 3 | ≤ 1 |
-| **Loop** | ≥2 instances of circular/repetitive reasoning | ≤ 12 | ≤ 2 | 0 |
-
-### Automated Evaluation Pipeline
-
-DCBench supports an **LLM-as-a-judge** evaluation pipeline:
-
-1. **Answer Collection**: Run target LLM agents against the benchmark questions
-2. **Automated Scoring**: Use a judge LLM with the scoring rubric to evaluate responses
-3. **Score Aggregation**: Aggregate scores across dimensions and categories
-
 ---
 
 ## Getting Started
