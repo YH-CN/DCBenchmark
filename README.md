@@ -259,27 +259,6 @@ Use the scoring rubric in `score_card/scoring_card_v5_4.md` to evaluate model re
 </tr>
 </table>
 
----
-
-## Repository Structure
-
-```
-DCBench/
-├── README.md                          # This file
-├── dataset/
-│   └── DCBench_1000_20260209.jsonl    # Main benchmark dataset (1,025 questions)
-├── score_card/
-│   └── scoring_card_v5_4.md           # Evaluation scoring rubric
-└── ...
-```
-
----
-
-## Limitations
-
-- **Text-Only Table Context**: Models receive table schemas and sample rows rather than full raw data. While this enables standardized evaluation, it may not fully capture scenarios requiring direct data manipulation.
-- **Single Difficulty Level**: The current release focuses on expert-level (difficulty 5) questions. Future releases may include a broader difficulty spectrum.
-- **English-Only Questions**: Questions are currently in English. A Chinese version is under development.
 
 ---
 
@@ -303,7 +282,6 @@ If you use DCBench in your research, please cite:
   year={2026}
 }
 ```
-
 ---
 
 ## Contact
